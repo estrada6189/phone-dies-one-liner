@@ -15,6 +15,8 @@ assert 1 <= len(LINE) <= 140, f"line is {len(LINE)} chars, must be 1-140"
 assert LINE.strip(), "line must not be only whitespace"
 assert "\n" not in LINE, "line must be a single line"
 assert LINE.count(".") == 1 and LINE.endswith("."), "line must be exactly one sentence"
+assert LINE == LINE.strip(), "line must have no leading or trailing whitespace"
+assert LINE[0].isupper(), "line must start with a capital letter"
 
 
 def main() -> None:
